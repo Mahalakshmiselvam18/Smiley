@@ -64,6 +64,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT
-"C:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot (24).png"
+![Uploading image.png…]()
+
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
